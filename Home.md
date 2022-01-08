@@ -4,4 +4,4 @@ Course: Java
 
 Term: Fall 2021
 
-These all are projects which I did for the course.
+Attached are all the projects which I did for the course.
